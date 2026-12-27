@@ -1,0 +1,17 @@
+:root {
+  --mainGreen: #193c29;
+  --colorLight: #efefee;
+  --font-main: "Inter", sans-serif;
+
+  --text-small: 0.875rem; /* 14px: apoio, legendas */
+  --text-medium: 1rem; /* 16px: texto, inputs, botões */
+  --text-large: 1.25rem; /* 20px: subtítulos */
+  --text-title: 1.8rem; /* 32px: título da página */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-main);
+}
