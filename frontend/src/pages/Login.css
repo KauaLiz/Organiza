@@ -1,0 +1,106 @@
+.loginContainer {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  height: 100vh;
+}
+
+.loginBoxLeft,
+.loginBoxRight {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.logoImage {
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+  flex: 1;
+
+  & img {
+    max-width: 550px;
+    max-height: 150px;
+  }
+}
+
+.loginTitle {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex: 1;
+  color: var(--mainGreen);
+  text-align: center;
+  font-size: var(--text-large);
+}
+
+.loginBoxRight {
+  justify-content: center;
+  background-color: var(--mainGreen);
+  color: white;
+  gap: 20px;
+}
+
+.loginHeader {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 10px;
+  flex: 1;
+
+  & h2 {
+    font-size: var(--text-title);
+    font-weight: 500;
+  }
+
+  & p {
+    font-size: var(--text-large);
+  }
+}
+
+.loginForm {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  text-align: left;
+  flex: 2;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+
+  & label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: var(--text-medium);
+  }
+
+  & input {
+    font-size: var(--text-medium);
+
+    min-width: 350px;
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+  }
+
+  & input[type="submit"] {
+    cursor: pointer;
+    transition: all ease 0.2s;
+  }
+
+  & input[type="submit"]:hover {
+    cursor: pointer;
+    outline: 1px solid white;
+  }
+
+  & input[type="submit"]:focus-visible {
+    outline: 1px solid white;
+  }
+}
