@@ -6,7 +6,7 @@ function Login() {
       <div className="loginContainer">
         <div className="loginBoxLeft">
           <div className="logoImage">
-            <img src="../../public/organiza-logo.png" />
+            <img src="../../organiza-logo.png" />
           </div>
           <div className="loginTitle">
             <h1>Sistema de Gestão de Serviços</h1>
